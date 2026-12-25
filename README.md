@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.0.1**](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.0.2**](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -23,9 +23,9 @@
 | **اللعبة** | Lost & Found: A This Bed We Made Story |
 | **المعرّف على Steam** | [4333200](https://store.steampowered.com/app/4333200) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.0.1 — 2026-12-23 |
-| **حجم الحزمة** | 7.5 م.ب |
-| **صيغة التوزيع** | حزمة ZIP — ملفات ترجمة فقط |
+| **الإصدار** | v1.0.2 — 2026-12-25 |
+| **حجم الحزمة** | 44.2 م.ب |
+| **صيغة التوزيع** | حزمة ZIP — برنامج تثبيت + ملفات ترجمة |
 
 ## ما الذي يشمله
 
@@ -39,52 +39,48 @@
 
 - نسخة أصلية من **Lost & Found: A This Bed We Made Story** على Steam (رقم اللعبة 4333200) — Windows.
 - إغلاق اللعبة تمامًا قبل التثبيت.
-- **Python 3.10 أو أحدث** لتشغيل أداة التثبيت (من python.org). لا تحتاج اتصالًا بالإنترنت.
 
 ## التثبيت
 
 1. أغلق اللعبة تمامًا من Steam.
-2. فك ضغط الحزمة في مجلد فارغ، وانقر نقرًا مزدوجًا على `TML_Launcher.pyw`.
-3. اختر مجلد اللعبة (المجلد الذي فيه `LostAndFound.exe`)، ثم اضغط **تثبيت التعريب**.
-4. افتح اللعبة: الإعدادات ← الإعدادات العامة ← «لغة النص» ← اختر **Ar** ← **حفظ**.
+2. فك ضغط الحزمة في مجلد فارغ.
+3. انقر نقرًا مزدوجًا على `LostAndFoundArabic.exe`.
+4. تأكّد من مجلد اللعبة (المجلد الذي فيه `LostAndFound.exe`). يكتشف البرنامج المجلد تلقائيًا من Steam عادةً؛ إن لم يظهر فاضغط **استعراض**.
+5. اضغط **ثبّت التعريب**.
+6. افتح اللعبة: الإعدادات ← الإعدادات العامة ← «لغة النص» ← اختر **Ar** ← **حفظ**.
 
 بديل بسطر الأوامر من داخل مجلد الحزمة:
 
 ```bat
-python apply_patch.py "مسار مجلد اللعبة"
+LostAndFoundArabic.exe --install --game "مسار مجلد اللعبة"
 ```
 
-الأداة تضيف ملفات التعريب إلى مجلد اللعبة فقط، وتتحقق من الملفات قبل النسخ، ولا تلمس ملفات الحفظ.
+البرنامج لا يحتاج Python ولا اتصالًا بالإنترنت. يتحقق من ملفات اللعبة، ويأخذ نسخة احتياطية من كل ملف أصلي، ثم يثبّت التعريب. لا تُلمس ملفات الحفظ.
 
 ## الإزالة والاستعادة
 
 1. أغلق اللعبة.
-2. شغّل الأداة نفسها واضغط **إزالة التعريب**، أو نفّذ:
+2. شغّل `LostAndFoundArabic.exe` نفسه واضغط **أزل التعريب**، أو نفّذ من موجه الأوامر داخل مجلد الحزمة:
 
 ```bat
-python remove_patch.py "مسار مجلد اللعبة"
+LostAndFoundArabic.exe --uninstall --game "مسار مجلد اللعبة"
 ```
 
-فتُحذف ملفات التعريب ويعود المجلد إلى حالته الأصلية.
 3. بديل دائم: Steam ← خصائص اللعبة ← الملفات المثبّتة ← **التحقق من سلامة ملفات اللعبة**.
 
-> ملفات الحفظ والإعدادات الشخصية لا تُلمس.
+> النسخ الاحتياطية داخل مجلد اللعبة تُستخدم للاستعادة عند الإزالة. ملفات الحفظ والإعدادات الشخصية لا تُلمس.
 
 ## التحقق من الحزمة
 
 ```bat
-certutil -hashfile LostAndFound_Arabic_v1.0.1.zip SHA256
+certutil -hashfile LostAndFound_Arabic_v1.0.2.zip SHA256
 ```
 
-البصمة الصحيحة موجودة في `SHA256SUMS.txt`. وللتحقق من ملفات الحزمة بعد فك الضغط:
-
-```bat
-python verify_patch.py
-```
+البصمة الصحيحة موجودة في `SHA256SUMS.txt`.
 
 ## تحذير برامج الحماية
 
-الأداة لا تتصل بالإنترنت، ولا تحتاج صلاحيات مدير. بعض برامج الحماية تنبّه على سكربتات Python غير الموقّعة. لا تعطّل الحماية: استثنِ مجلد الحزمة أو افحص الملف في VirusTotal أو قارن البصمة في `SHA256SUMS.txt`.
+البرنامج لا يتصل بالإنترنت، ولا يحتاج صلاحيات مدير، ولا يكتب في سجل النظام. بعض برامج الحماية تنبّه على البرامج غير الموقّعة. لا تعطّل الحماية: استثنِ مجلد الحزمة أو افحص الملف في VirusTotal أو قارن البصمة في `SHA256SUMS.txt`.
 
 ## حدود التعريب
 
@@ -96,6 +92,11 @@ python verify_patch.py
 - صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
 
 ## سجل التغييرات
+
+### v1.0.2 — 2026-12-25
+
+- حزمة جديدة (44.2 م.ب) ببرنامج تثبيت بنقرة مزدوجة: يكتشف مجلد اللعبة، وفيه **ثبّت التعريب** و**أزل التعريب**، ولا يحتاج Python ولا اتصالًا بالإنترنت.
+- التعريب نفسه (2,034 نصًا) بلا تغيير في النصوص.
 
 ### v1.0.1 — 2026-12-23
 
@@ -124,7 +125,7 @@ python verify_patch.py
 
 An Arabic localization for Lost & Found: A This Bed We Made Story: menus, settings, dialogue, messages, journals, item descriptions, newspapers, credits and the two main-menu slides, with an Arabic font (Noto Sans Arabic) and correct direction.
 
-Install: close the game, unzip the pack, double-click `TML_Launcher.pyw`, pick the game folder (the one with `LostAndFound.exe`) and press **تثبيت التعريب** (install). Requires Python 3.10 or newer. Then open Settings → General Settings → Text Language → **Ar** → Save. Remove with the same tool; Steam → Verify integrity of game files also works. Save files and personal settings are never touched.
+Install: close the game, unzip the pack, run `LostAndFoundArabic.exe`, check the game folder (found automatically) and press **ثبّت التعريب** (install). No Python needed. Then open Settings → General Settings → Text Language → **Ar** → Save. Remove with the same tool; Steam → Verify integrity of game files also works. Save files and personal settings are never touched.
 
 Download the latest version from [Releases](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/releases).
 This pack contains translation files only — no game assets. The game and its assets belong to their owners.
