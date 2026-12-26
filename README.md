@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.0.3**](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.0.4**](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -23,7 +23,7 @@
 | **اللعبة** | Lost & Found: A This Bed We Made Story |
 | **المعرّف على Steam** | [4333200](https://store.steampowered.com/app/4333200) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.0.3 — 2026-12-25 |
+| **الإصدار** | v1.0.4 — 2026-12-26 |
 | **حجم الحزمة** | 44.2 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — برنامج تثبيت + ملفات ترجمة |
 
@@ -73,7 +73,7 @@ LostAndFoundArabic.exe --uninstall --game "مسار مجلد اللعبة"
 ## التحقق من الحزمة
 
 ```bat
-certutil -hashfile LostAndFound_Arabic_v1.0.3.zip SHA256
+certutil -hashfile LostAndFound_Arabic_v1.0.4.zip SHA256
 ```
 
 البصمة الصحيحة موجودة في `SHA256SUMS.txt`.
@@ -88,10 +88,18 @@ certutil -hashfile LostAndFound_Arabic_v1.0.3.zip SHA256
 - اسم اللغة في قائمة الاختيار يظهر **Ar** بدل «العربية».
 - اتجاه تسميات بعض شاشات الإعدادات يبقى من اليسار لليمين كما صُمّم في اللعبة، بينما النصوص العربية تُقرأ وتُعرض بشكل صحيح.
 - الصور والشعارات واسم اللعبة تبقى كما هي.
+- عنوان «One Month Later» ثلاثي الأبعاد في بداية اللعبة يظهر بالإنجليزية (خط العنوان ثلاثي الأبعاد في اللعبة لا يحتوي حروفًا عربية).
 - الترجمة غير رسمية، أُعدّت لهذه اللعبة وحدها؛ وأي تحديث من المطوّر قد يحتاج نسخة جديدة.
 - صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
 
 ## سجل التغييرات
+
+### v1.0.4 — 2026-12-26
+
+- **إصلاح قص النصوص في الأعلى:** الشريط العلوي (تلميحات الحوار وتخطي الحوار واللعب) كان مقصوصًا من الأسفل؛ ضُبطت مقاييس الخطوط الرأسية لتطابق خطوط اللعبة الأصلية.
+- **إصلاح تداخل وقص وصف الأغراض والصحف:** صفحة إعلان «سيراتين» (سيريتين/أوكسازيبام) وواجهة الفحص أصبحت تُعرض كاملة بدون تداخل.
+- **إصلاح المربعات في العنوان السينمائي:** «One Month Later» في بداية اللعبة يظهر الآن نصًا سليمًا كما صمّمه المطوّر (بالإنجليزية لأن خط العنوان ثلاثي الأبعاد لا يحتوي حروفًا عربية).
+- النصوص العربية (2,034 نصًا) كما هي بلا تغيير.
 
 ### v1.0.3 — 2026-12-25
 
